@@ -1,0 +1,6 @@
+{
+  "eval_log_version": "1.0",
+  "schema": "fpt-evaluate/assets/eval-log-schema.json",
+  "description": "Running evaluation log for first-principles thinking cycles. Managed by /fpt-evaluate.",
+  "entries": []
+}
